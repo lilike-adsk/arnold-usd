@@ -62,6 +62,12 @@
                         "loadWithRenderer": "Arnold",
                         "priority": 0,
                         "displayName": "Arnold: propagate dirty prims"
+                    },
+                    "HdArnoldCustomPrimvarSceneIndexPlugin" : {
+                        "bases": ["HdSceneIndexPlugin"],
+                        "loadWithRenderer": "Arnold",
+                        "priority": 0,
+                        "displayName": "Arnold: map custom primvars"
                     }
                 }
             },

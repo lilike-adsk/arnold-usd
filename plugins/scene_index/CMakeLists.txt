@@ -9,6 +9,7 @@ set(SRC
     implicitSurfaceSIP.cpp
     lightLinkingSIP.cpp
     nurbsApproximatingSIP.cpp
+    customPrimvarsSIP.cpp
 )
 
 set(HDR
@@ -21,6 +22,7 @@ set(HDR
     propagateDirtyPrimsSIP.h
     implicitSurfaceSIP.h
     nurbsApproximatingSIP.h
+    customPrimvarsSIP.h
 )
 
 # Add objects for the hydra procedural
